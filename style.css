@@ -1,0 +1,94 @@
+/* --- Import Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Inter:wght@400;600&display=swap');
+
+/* --- Base Body Styles --- */
+body {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f9fafb; /* A slightly different, clean gray */
+}
+
+/* --- Use Poppins for Headings --- */
+.font-poppins {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- Hero Section Enhancement --- */
+#home {
+    /* A subtle, modern gradient */
+    background: linear-gradient(45deg, #f3e8ff, #e0e7ff);
+}
+
+/* --- Custom Category Button Styles --- */
+.category-btn {
+    padding: 0.75rem 1.75rem; /* Slightly larger for a better feel */
+    font-weight: 600;
+    border-radius: 9999px; /* pill shape */
+    border: 1px solid #e5e7eb; /* gray-200 */
+    background-color: white;
+    color: #374151; /* gray-700 */
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.category-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.category-btn.active {
+    background-color: #4f46e5; /* indigo-600 */
+    color: white;
+    border-color: #4f46e5; /* indigo-600 */
+    box-shadow: 0 7px 20px -5px rgba(79, 70, 229, 0.4);
+    transform: translateY(-2px);
+}
+
+
+/* --- Custom Product Card for Grid --- */
+.product-card {
+    background-color: white;
+    border-radius: 1.5rem; /* 24px - more rounded for a modern feel */
+    overflow: hidden;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.07), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f4f6f3; /* A very subtle border */
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15);
+}
+
+/* --- Prevent layout shift on image load --- */
+.product-card-img {
+    aspect-ratio: 1 / 1; /* Enforce a square aspect ratio for uniformity */
+    object-fit: cover;
+    width: 100%;
+}
+
+/* --- Add to Cart Button on Card --- */
+.product-card .add-to-cart {
+    font-size: 0.875rem;
+}
+
+/* --- Hide attribute for Alpine.js --- */
+[x-cloak] {
+    display: none !important;
+}
+
+/* --- Add a subtle background dot pattern --- */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: radial-gradient(circle at 1px 1px, #e5e7eb 1px, transparent 0);
+    background-size: 20px 20px;
+    opacity: 0.5;
+    z-index: -1;
+}
+
